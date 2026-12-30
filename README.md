@@ -1,6 +1,5 @@
 <div align="center">
   <h1>Protótipo IoT: Monitoramento Preditivo do Rio Jaguareguava</h1>
-  <p><strong>Idealização de uma interface digital para o monitoramento socioecológico do Rio Jaguareguava</strong></p>
 </div>
 
 <div align="center">
@@ -20,6 +19,12 @@ Este projeto consiste na **idealização de uma interface digital** proposta no 
 </div>
 
 <p align="center"><em>Demonstração do protótipo.</em></p>
+
+## 🌊 Por que este projeto?
+
+A Sabesp estuda captar água do Rio Jaguareguava como parte do Sistema Produtor Itatinga, com vazão estimada de 220 L/s, em estudos que ainda estavam em desenvolvimento segundo ofício da empresa (2026). A preocupação que motiva este trabalho é que a captação comprometa o rio, a ponto de secá-lo, afetando um ambiente inserido em unidades de conservação e usado para lazer, canoagem e ecoturismo.
+
+A ideia do painel é que, se implementado com sensores reais, ele reúna dados concretos e acessíveis sobre o nível, a vazão e a qualidade da água. Com esse histórico, a sociedade teria base para avaliar os impactos da captação e contestá-la caso os dados confirmem o risco.
 
 ## 💡 Proposta do Projeto
 
